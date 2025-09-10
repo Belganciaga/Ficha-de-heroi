@@ -1,0 +1,112 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Texto de boas-vindas -->
+        <TextView
+            android:id="@+id/txtBemVindo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bem-vindo ao Gerador de Ficha!"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Selecione sua classe -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selecione sua classe:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/radioGroupAlinhamento"
+            android:layout_width="253dp"
+            android:layout_height="105dp">
+
+            <RadioButton
+                android:id="@+id/rbHeroi"
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:text="Herói" />
+
+            <RadioButton
+                android:id="@+id/rbVilao"
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:text="Vilão" />
+
+            <RadioButton
+                android:id="@+id/rbAntiHeroi"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:text="Anti-herói" />
+        </RadioGroup>
+
+        <!-- Selecione seus poderes -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selecione seus poderes:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/cbVoo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Voo" />
+
+        <CheckBox
+            android:id="@+id/cbForca"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Super-força" />
+
+        <CheckBox
+            android:id="@+id/cbTelepatia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Telepatia" />
+
+        <CheckBox
+            android:id="@+id/cbVelocidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Velocidade" />
+
+        <!-- Selecione seu avatar -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selecione seu avatar:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <ImageView
+            android:id="@+id/imgAvatar"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/avatar1" />
+
+        <!-- Botão -->
+        <Button
+            android:id="@+id/btnGerarFicha"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Gerar Ficha" />
+
+    </LinearLayout>
+</ScrollView>
