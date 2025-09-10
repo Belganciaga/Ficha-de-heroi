@@ -1,9 +1,9 @@
 package com.example.meuheroi
 
-
 import android.os.Bundle
 import android.widget.Button
 import android.widget.ImageView
+import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 
@@ -22,16 +22,23 @@ class FichaHeroiActivity : AppCompatActivity() {
         val txtNome = findViewById<TextView>(R.id.txtNomeFinal)
         val txtAlinhamento = findViewById<TextView>(R.id.txtAlinhamentoFinal)
         val txtPoderes = findViewById<TextView>(R.id.txtPoderesFinal)
+        val rootLayout = findViewById<LinearLayout>(R.id.rootFicha) // root do XML
 
+        // Atualiza informações
         imgAvatar.setImageResource(avatarResId)
         txtNome.text = "Codinome: $nome"
         txtAlinhamento.text = "Alinhamento: $alinhamento"
         txtPoderes.text = "Poderes: ${poderes?.joinToString(", ")}"
 
-        // Bônus: botão editar
-        val btnEditar = findViewById<Button>(R.id.btnEditar)
-        btnEditar.setOnClickListener {
-            finish() // volta pra criação
+        // 🎨 Mudar a cor de fundo de acordo com a classe
+        when (alinhamento) {
+            "Herói" -> rootLayout.setBackgroundColor(getColor(R.color.azulHeroi))
+            "Vilão" -> rootLayout.setBackgroundColor(getColor(R.color.vermelhoVilao))
+            "Anti-herói" -> rootLayout.setBackgroundColor(getColor(R.color.cinzaAntiHeroi))
         }
+
+        // Botão editar
+        val btnEditar = findViewById<Button>(R.id.btnEditar)
+        btnEditar.setOnClickListener { finish() }
     }
 }

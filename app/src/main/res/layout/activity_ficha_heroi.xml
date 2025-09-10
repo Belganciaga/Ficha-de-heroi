@@ -1,4 +1,5 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootFicha"
     android:orientation="vertical"
     android:gravity="center"
     android:padding="16dp"
